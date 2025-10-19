@@ -2,7 +2,7 @@
 
 # folder strucure
 
-    src/
+    Blog/
     ├── features/
     │    ├── auth/
     │    │    ├── components/
@@ -10,16 +10,21 @@
     │    │    ├── services/
     │    │    ├── types/
     │    │    └── index.ts
-    │    ├── products/
-    │    ├── cart/
+    │    ├── posts/
+    │    ├── aboutme/
     ├── components/       # Shared UI components
     ├── hooks/            # Global hooks
     ├── utils/
     ├── assets/
     ├── redux/            # Redux/Zustand
-    ├── pages/ (Next.js)
+    ├── app/
+    |    ├── layout.ts
+    |    ├── page.ts
+    |    ├── global.css
+    ├    ├── post/
+    │         ├── index.ts
+    │         ├── [id].ts 
     ├── styles/
-    └── App.tsx
 
 # tech stack
 
@@ -27,3 +32,16 @@
     tailwind
     bun
     redux
+
+# context
+
+    - features 
+    - save/marklist posts (auth)
+    - daily checklist (auth)
+    - daily tips/tricks (auth)
+    - add comment/like post
+    - pages
+        - library
+        - blog
+        - discussions
+    
