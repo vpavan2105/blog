@@ -1,8 +1,11 @@
+import Main from '@/features/auth/components/Main'
 
-export default function Home() {
+const page = () => {
   return (
-    <div>
-
-    </div>
-  );
+    <>
+      <Main/>
+    </>
+  )
 }
+
+export default page
